@@ -1,0 +1,64 @@
+Devanagari Character Recognition - HOG + Linear SVM
+Train images: 78200 | Test images: 13800 | Classes: 46 | HOG features: 1764
+
+Accuracy            : 0.9480
+Precision (macro)   : 0.9482
+Recall    (macro)   : 0.9480
+F1-score  (macro)   : 0.9480
+Precision (weighted): 0.9482
+Recall    (weighted): 0.9480
+F1-score  (weighted): 0.9480
+
+Classification report
+              precision    recall  f1-score   support
+
+          ka       0.98      0.98      0.98       300
+         kha       0.98      0.96      0.97       300
+          ga       0.96      0.97      0.97       300
+         gha       0.91      0.89      0.90       300
+         kna       0.95      0.95      0.95       300
+         cha       0.95      0.94      0.94       300
+        chha       0.93      0.90      0.92       300
+          ja       0.95      0.93      0.94       300
+         jha       0.97      0.98      0.98       300
+         yna       0.95      0.95      0.95       300
+    taamatar       0.97      0.93      0.95       300
+        thaa       0.98      0.97      0.97       300
+         daa       0.94      0.96      0.95       300
+        dhaa       0.94      0.95      0.94       300
+        adna       0.99      0.97      0.98       300
+          ta       0.95      0.98      0.97       300
+         tha       0.87      0.89      0.88       300
+          da       0.90      0.93      0.91       300
+         dha       0.90      0.91      0.91       300
+          na       0.89      0.91      0.90       300
+          pa       0.93      0.95      0.94       300
+         pha       0.99      0.97      0.98       300
+          ba       0.87      0.89      0.88       300
+         bha       0.94      0.91      0.93       300
+          ma       0.93      0.92      0.92       300
+         yaw       0.88      0.89      0.88       300
+          ra       0.95      0.97      0.96       300
+          la       0.96      0.95      0.95       300
+         waw       0.89      0.89      0.89       300
+     motosaw       0.97      0.96      0.97       300
+petchiryakha       0.94      0.95      0.95       300
+   patalosaw       0.92      0.90      0.91       300
+          ha       0.95      0.94      0.94       300
+       chhya       0.93      0.95      0.94       300
+         tra       0.94      0.94      0.94       300
+         gya       0.95      0.93      0.94       300
+     digit_0       1.00      1.00      1.00       300
+     digit_1       0.98      0.99      0.99       300
+     digit_2       0.98      0.97      0.97       300
+     digit_3       0.97      0.97      0.97       300
+     digit_4       0.98      0.99      0.99       300
+     digit_5       0.98      0.99      0.98       300
+     digit_6       0.97      0.97      0.97       300
+     digit_7       0.99      1.00      1.00       300
+     digit_8       0.97      0.99      0.98       300
+     digit_9       1.00      0.97      0.98       300
+
+    accuracy                           0.95     13800
+   macro avg       0.95      0.95      0.95     13800
+weighted avg       0.95      0.95      0.95     13800
