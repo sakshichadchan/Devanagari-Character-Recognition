@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dataset is large - do NOT upload it to GitHub
+dataset/*
+!dataset/.gitkeep
+
+# NOTE: models/ and results/ are intentionally NOT ignored,
+# because Streamlit Cloud needs the trained model from GitHub.
