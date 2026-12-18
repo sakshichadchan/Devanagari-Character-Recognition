@@ -1,0 +1,293 @@
+{
+  "image_size": 32,
+  "hog_params": {
+    "orientations": 9,
+    "pixels_per_cell": [
+      4,
+      4
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "block_norm": "L2-Hys"
+  },
+  "classes": [
+    {
+      "index": 0,
+      "folder": "character_1_ka",
+      "name": "ka",
+      "character": "क"
+    },
+    {
+      "index": 1,
+      "folder": "character_2_kha",
+      "name": "kha",
+      "character": "ख"
+    },
+    {
+      "index": 2,
+      "folder": "character_3_ga",
+      "name": "ga",
+      "character": "ग"
+    },
+    {
+      "index": 3,
+      "folder": "character_4_gha",
+      "name": "gha",
+      "character": "घ"
+    },
+    {
+      "index": 4,
+      "folder": "character_5_kna",
+      "name": "kna",
+      "character": "ङ"
+    },
+    {
+      "index": 5,
+      "folder": "character_6_cha",
+      "name": "cha",
+      "character": "च"
+    },
+    {
+      "index": 6,
+      "folder": "character_7_chha",
+      "name": "chha",
+      "character": "छ"
+    },
+    {
+      "index": 7,
+      "folder": "character_8_ja",
+      "name": "ja",
+      "character": "ज"
+    },
+    {
+      "index": 8,
+      "folder": "character_9_jha",
+      "name": "jha",
+      "character": "झ"
+    },
+    {
+      "index": 9,
+      "folder": "character_10_yna",
+      "name": "yna",
+      "character": "ञ"
+    },
+    {
+      "index": 10,
+      "folder": "character_11_taamatar",
+      "name": "taamatar",
+      "character": "ट"
+    },
+    {
+      "index": 11,
+      "folder": "character_12_thaa",
+      "name": "thaa",
+      "character": "ठ"
+    },
+    {
+      "index": 12,
+      "folder": "character_13_daa",
+      "name": "daa",
+      "character": "ड"
+    },
+    {
+      "index": 13,
+      "folder": "character_14_dhaa",
+      "name": "dhaa",
+      "character": "ढ"
+    },
+    {
+      "index": 14,
+      "folder": "character_15_adna",
+      "name": "adna",
+      "character": "ण"
+    },
+    {
+      "index": 15,
+      "folder": "character_16_tabala",
+      "name": "ta",
+      "character": "त"
+    },
+    {
+      "index": 16,
+      "folder": "character_17_tha",
+      "name": "tha",
+      "character": "थ"
+    },
+    {
+      "index": 17,
+      "folder": "character_18_da",
+      "name": "da",
+      "character": "द"
+    },
+    {
+      "index": 18,
+      "folder": "character_19_dha",
+      "name": "dha",
+      "character": "ध"
+    },
+    {
+      "index": 19,
+      "folder": "character_20_na",
+      "name": "na",
+      "character": "न"
+    },
+    {
+      "index": 20,
+      "folder": "character_21_pa",
+      "name": "pa",
+      "character": "प"
+    },
+    {
+      "index": 21,
+      "folder": "character_22_pha",
+      "name": "pha",
+      "character": "फ"
+    },
+    {
+      "index": 22,
+      "folder": "character_23_ba",
+      "name": "ba",
+      "character": "ब"
+    },
+    {
+      "index": 23,
+      "folder": "character_24_bha",
+      "name": "bha",
+      "character": "भ"
+    },
+    {
+      "index": 24,
+      "folder": "character_25_ma",
+      "name": "ma",
+      "character": "म"
+    },
+    {
+      "index": 25,
+      "folder": "character_26_yaw",
+      "name": "yaw",
+      "character": "य"
+    },
+    {
+      "index": 26,
+      "folder": "character_27_ra",
+      "name": "ra",
+      "character": "र"
+    },
+    {
+      "index": 27,
+      "folder": "character_28_la",
+      "name": "la",
+      "character": "ल"
+    },
+    {
+      "index": 28,
+      "folder": "character_29_waw",
+      "name": "waw",
+      "character": "व"
+    },
+    {
+      "index": 29,
+      "folder": "character_30_motosaw",
+      "name": "motosaw",
+      "character": "श"
+    },
+    {
+      "index": 30,
+      "folder": "character_31_petchiryakha",
+      "name": "petchiryakha",
+      "character": "ष"
+    },
+    {
+      "index": 31,
+      "folder": "character_32_patalosaw",
+      "name": "patalosaw",
+      "character": "स"
+    },
+    {
+      "index": 32,
+      "folder": "character_33_ha",
+      "name": "ha",
+      "character": "ह"
+    },
+    {
+      "index": 33,
+      "folder": "character_34_chhya",
+      "name": "chhya",
+      "character": "क्ष"
+    },
+    {
+      "index": 34,
+      "folder": "character_35_tra",
+      "name": "tra",
+      "character": "त्र"
+    },
+    {
+      "index": 35,
+      "folder": "character_36_gya",
+      "name": "gya",
+      "character": "ज्ञ"
+    },
+    {
+      "index": 36,
+      "folder": "digit_0",
+      "name": "digit_0",
+      "character": "०"
+    },
+    {
+      "index": 37,
+      "folder": "digit_1",
+      "name": "digit_1",
+      "character": "१"
+    },
+    {
+      "index": 38,
+      "folder": "digit_2",
+      "name": "digit_2",
+      "character": "२"
+    },
+    {
+      "index": 39,
+      "folder": "digit_3",
+      "name": "digit_3",
+      "character": "३"
+    },
+    {
+      "index": 40,
+      "folder": "digit_4",
+      "name": "digit_4",
+      "character": "४"
+    },
+    {
+      "index": 41,
+      "folder": "digit_5",
+      "name": "digit_5",
+      "character": "५"
+    },
+    {
+      "index": 42,
+      "folder": "digit_6",
+      "name": "digit_6",
+      "character": "६"
+    },
+    {
+      "index": 43,
+      "folder": "digit_7",
+      "name": "digit_7",
+      "character": "७"
+    },
+    {
+      "index": 44,
+      "folder": "digit_8",
+      "name": "digit_8",
+      "character": "८"
+    },
+    {
+      "index": 45,
+      "folder": "digit_9",
+      "name": "digit_9",
+      "character": "९"
+    }
+  ]
+}
