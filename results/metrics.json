@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.9479710144927537,
+  "precision_macro": 0.9482034541117655,
+  "recall_macro": 0.9479710144927536,
+  "f1_macro": 0.9480025770489029,
+  "precision_weighted": 0.9482034541117655,
+  "recall_weighted": 0.9479710144927537,
+  "f1_weighted": 0.9480025770489031,
+  "train_images": 78200,
+  "test_images": 13800,
+  "num_classes": 46,
+  "num_features": 1764
+}
